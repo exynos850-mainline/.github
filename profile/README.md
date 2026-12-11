@@ -33,13 +33,12 @@ The Exynos850 has some support for custom operating systems, with postmarketOS b
 It is also useful to mention the Winlink E850-96 board based on the Exynos850, which has very well documented support in the mainline kernel, and quite a lot of code available for it, being available at Linaro's git.
 The WinLink E850-96 board is also implemented in the mainline Linux kernel and U-Boot.
 
-Currently, the Samsung Galaxy A12 Nacho is implemented in uniLoader, a secondary bootloader used for a variety of purposes. The Samsung Galaxy A13 is WIP in a fork.
+As of 11/12/26, the Samsung Galaxy A12s, A13 and A21s all have support in uniLoader. The A13 has experimental support for UEFI environments, based off the exynos9830 silicium port.
 
 - Credits: [U-Boot Docs](https://docs.u-boot.org/en/latest/board/samsung/e850-96.html)
 
 ### Credits
-- famfo, base device tree for a127f, which i based my a135f device tree on,
-  whole reason i started this
+- e850-96 linaro devs, who helped out a lot and submitted the original exynos850 code upstream.
 - ivoszbg, for uniLoader, wouldnt boot without it
 - halal-beef, botchedrpr and the exynos990-mainline team, where i got reference from
 - everyone else who helped me gather info
@@ -47,7 +46,7 @@ Currently, the Samsung Galaxy A12 Nacho is implemented in uniLoader, a secondary
 #### Currently working on the following:
 
 - exynos850-mainline, right here
-- postmarketOS (mainline WIP)
+- postmarketOS, right here
 
 ### Go check out Thomas’s a21s repo [linux](https://github.com/samsungexynos850/linux)
 ---
